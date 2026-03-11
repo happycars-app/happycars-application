@@ -17,11 +17,11 @@ So that I can build features on a solid foundation.
 **Given** the starter templates from architecture
 **When** I run the initialization commands
 **Then** Spring Boot backend compiles successfully
-**And** Next.js web app runs locally
+**And** Next.js web app runs locally 
 **And** Flutter mobile app builds for iOS/Android
 **And** Vite admin portal starts locally
 
----
+--- 
 
 ### Story 1.2: Database Schema & User Entity
 
